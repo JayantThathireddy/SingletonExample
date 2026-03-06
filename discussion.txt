@@ -1,0 +1,8 @@
+1. In the Scoreboard exercise, why does the hash code remain the same for all rounds? 
+[ANS] The hash code remains the same as its the same location that the data is coming from. This proves that the data is coming from the same repository for all of the rounds.
+
+2. If we removed the Singleton and allowed each player to have its own scoreboard, what problems would arise? 
+[ANS] Not all of the score information would be from the same repository causing inconsistencies on the scoreboard depending on which one is viewed.
+
+3. How could you modify the Scoreboard Singleton to also log scores to a file? 
+[ANS] Pass in the file as a private variable and update the log as new scores are recorded.
